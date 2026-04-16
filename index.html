@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Numeros Primos </title>
+</head>
+
+<body>
+    <h1>Contar Numeros Primos </h1>
+    <form onsubmit="mostrarDatos(event)" method="get">
+        <div>
+            <label for="inicio">Ponga el inicio de la serie </label>
+            <input type="text" name="inicio" id="inicio">
+        </div>
+        <div>
+            <label for="fin">Ponga el dinal de la serie </label>
+            <input type="text" name="fin" id="fin">
+        </div>
+        <div>
+            <button id="boton">Mostar resultados </button>
+        </div>
+    </form>
+
+    <div>
+        <p id="serie"></p>
+        <p id="total"></p>
+        <p id="rango"></p>
+        <p id="primo"></p>
+    </div>
+    <script src="js/funciones.js"></script>
+</body>
+
+</html>
